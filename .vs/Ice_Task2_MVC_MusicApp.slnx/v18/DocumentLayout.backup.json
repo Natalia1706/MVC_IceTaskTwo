@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kiara\\source\\repos\\Ice_Task2_MVC_MusicApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4DD5E39D-32C4-B040-6E57-005DFA01C710}|Ice_Task2_MVC_MusicApp\\Ice_Task2_MVC_MusicApp.csproj|c:\\users\\kiara\\source\\repos\\ice_task2_mvc_musicapp\\ice_task2_mvc_musicapp\\models\\artist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DD5E39D-32C4-B040-6E57-005DFA01C710}|Ice_Task2_MVC_MusicApp\\Ice_Task2_MVC_MusicApp.csproj|solutionrelative:ice_task2_mvc_musicapp\\models\\artist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DD5E39D-32C4-B040-6E57-005DFA01C710}|Ice_Task2_MVC_MusicApp\\Ice_Task2_MVC_MusicApp.csproj|c:\\users\\kiara\\source\\repos\\ice_task2_mvc_musicapp\\ice_task2_mvc_musicapp\\models\\artistsong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DD5E39D-32C4-B040-6E57-005DFA01C710}|Ice_Task2_MVC_MusicApp\\Ice_Task2_MVC_MusicApp.csproj|solutionrelative:ice_task2_mvc_musicapp\\models\\artistsong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DD5E39D-32C4-B040-6E57-005DFA01C710}|Ice_Task2_MVC_MusicApp\\Ice_Task2_MVC_MusicApp.csproj|c:\\users\\kiara\\source\\repos\\ice_task2_mvc_musicapp\\ice_task2_mvc_musicapp\\models\\song.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DD5E39D-32C4-B040-6E57-005DFA01C710}|Ice_Task2_MVC_MusicApp\\Ice_Task2_MVC_MusicApp.csproj|solutionrelative:ice_task2_mvc_musicapp\\models\\song.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c93a910a-0fa6-4307-93a4-f2bd61ec7828}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ArtistSong.cs",
+              "DocumentMoniker": "C:\\Users\\kiara\\source\\repos\\Ice_Task2_MVC_MusicApp\\Ice_Task2_MVC_MusicApp\\Models\\ArtistSong.cs",
+              "RelativeDocumentMoniker": "Ice_Task2_MVC_MusicApp\\Models\\ArtistSong.cs",
+              "ToolTip": "C:\\Users\\kiara\\source\\repos\\Ice_Task2_MVC_MusicApp\\Ice_Task2_MVC_MusicApp\\Models\\ArtistSong.cs",
+              "RelativeToolTip": "Ice_Task2_MVC_MusicApp\\Models\\ArtistSong.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T08:27:59.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Song.cs",
+              "DocumentMoniker": "C:\\Users\\kiara\\source\\repos\\Ice_Task2_MVC_MusicApp\\Ice_Task2_MVC_MusicApp\\Models\\Song.cs",
+              "RelativeDocumentMoniker": "Ice_Task2_MVC_MusicApp\\Models\\Song.cs",
+              "ToolTip": "C:\\Users\\kiara\\source\\repos\\Ice_Task2_MVC_MusicApp\\Ice_Task2_MVC_MusicApp\\Models\\Song.cs",
+              "RelativeToolTip": "Ice_Task2_MVC_MusicApp\\Models\\Song.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T08:27:32.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Artist.cs",
+              "DocumentMoniker": "C:\\Users\\kiara\\source\\repos\\Ice_Task2_MVC_MusicApp\\Ice_Task2_MVC_MusicApp\\Models\\Artist.cs",
+              "RelativeDocumentMoniker": "Ice_Task2_MVC_MusicApp\\Models\\Artist.cs",
+              "ToolTip": "C:\\Users\\kiara\\source\\repos\\Ice_Task2_MVC_MusicApp\\Ice_Task2_MVC_MusicApp\\Models\\Artist.cs",
+              "RelativeToolTip": "Ice_Task2_MVC_MusicApp\\Models\\Artist.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T08:27:05.002Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
